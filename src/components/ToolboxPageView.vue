@@ -5,6 +5,7 @@ import { invoke } from '@tauri-apps/api/core';
 import appIconUrl from '../assets/app-icon.svg';
 import mirrorchyanUrl from '../assets/mirrorchyan.png';
 import raincloudUrl from '../assets/raincloud.png';
+import langlangyUrl from '../assets/langlangy.png';
 import bilibiliIconUrl from '../assets/bilibili.ico';
 import avatarUrl from '../assets/touxiang.jpg';
 import type { MemoryStatusInfo } from '../types';
@@ -359,6 +360,18 @@ onBeforeUnmount(() => {
                     <span class="toolbox-about-link-desc">{{ t('toolbox.mirrorchyanDesc') }}</span>
                   </div>
                   <button class="toolbox-about-link-button" type="button" :aria-label="t('toolbox.openLink')" @click.stop="openExternalUrl('https://mirrorchyan.com/zh/get-start?source=skihide-client')">
+                    <svg class="toolbox-about-link-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6h-2V7.41l-8.29 8.3-1.42-1.42 8.3-8.29H14V4Zm4 14V11h2v8a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h8v2H6v12h12Z" /></svg>
+                  </button>
+                </div>
+                <div class="toolbox-about-link-card">
+                  <span class="toolbox-about-link-logo toolbox-about-link-logo-langlangy">
+                    <img :src="langlangyUrl" alt="LangLangYun logo" />
+                  </span>
+                  <div class="toolbox-about-link-meta">
+                    <span class="toolbox-about-link-name">{{ t('toolbox.langlangyName') }}</span>
+                    <span class="toolbox-about-link-desc">{{ t('toolbox.langlangyDesc') }}</span>
+                  </div>
+                  <button class="toolbox-about-link-button" type="button" :aria-label="t('toolbox.openLink')" @click.stop="openExternalUrl('https://langlangy.cn/?ie13e34')">
                     <svg class="toolbox-about-link-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6h-2V7.41l-8.29 8.3-1.42-1.42 8.3-8.29H14V4Zm4 14V11h2v8a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h8v2H6v12h12Z" /></svg>
                   </button>
                 </div>

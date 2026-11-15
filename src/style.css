@@ -882,6 +882,24 @@ main {
   flex: 0 0 auto;
 }
 
+.toolbox-about-link-logo-langlangy {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 4px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(206, 230, 244, 0.9);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.toolbox-about-link-logo-langlangy img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
 .toolbox-about-link-meta {
   min-width: 0;
   flex: 1;
@@ -1421,6 +1439,12 @@ main {
 
 .theme-dark .toolbox-about-link-name {
   color: #f3f3f3;
+}
+
+.theme-dark .toolbox-about-link-logo-langlangy {
+  background: #f7fbff;
+  border-color: #4a5a66;
+  box-shadow: none;
 }
 
 .theme-dark .toolbox-about-link-button {
